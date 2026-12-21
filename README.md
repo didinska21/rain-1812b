@@ -20,3 +20,10 @@ Run it with:
 ```sh
 python3 main.py
 ```
+
+The exact-second details are deliberate: no puddles, no splashes on the
+ground, no wet footprints — only seven fat drops over the laundry, the hero
+splash on the white shirt, and the owner's betrayal face (eyes rolled up at
+the cloud, brows raised, mouth a small O) while her hand is still on the
+last clothespin. The overflowing basket at her feet and the startled cat
+sprinting for the sunny side complete the story in one frame, no text.
